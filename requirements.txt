@@ -1,0 +1,10 @@
+# ComfyUI-H3-V100-FP16-Fix
+#
+# 本插件除标准库外只依赖 PyTorch，不引入 numpy / triton / 任何编译扩展。
+# ComfyUI 本体安装时已经带好 torch，正常情况下不必单独执行本文件，
+# 它只用于独立排查环境或重建 venv 时对齐依赖。
+#
+# 注意：V100 是 sm_70，必须装 CUDA 11.8 及以上的 torch 构建
+# （官方 cu118 / cu121 / cu124 / cu126 轮子都可用），不要装 CPU 版。
+
+torch>=2.1

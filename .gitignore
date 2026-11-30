@@ -1,0 +1,44 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 本地调试快照（历史上留下的 __init__.py.bak_* 一律不入库）
+__init__.py.bak_*
+*.bak
+*.bak_*
+
+# 运行产物：插件自动学习出的 FP32 保底名单，属于本机状态，不进仓库
+learned_fp32/
+keep_fp32.txt
+keep_fp32_*.txt
+_archive_*/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
+*.swp
+
+# 模型权重与生成结果：本仓库只放插件代码，不承载任何模型
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.mp4
+*.webm
+output/
