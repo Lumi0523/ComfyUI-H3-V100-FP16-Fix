@@ -17,7 +17,7 @@ V100 没有 bf16，只能跑 fp16；H3 的 adaln 调制在 sigma≈1 的头几�
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://gitcode.com/gcw_xqpGIvOz/ComfyUI-H3-V100-FP16-Fix.git
+git clone https://github.com/Lumi0523/ComfyUI-H3-V100-FP16-Fix.git
 ```
 
 依赖只有 PyTorch（ComfyUI 自带），`requirements.txt` 一般不用单独执行。
@@ -168,6 +168,6 @@ UNETLoader / HyperFlowLoader → [H3 V100 FP16 修复] → EasyCache / TeaCache 
 
 GPL-3.0。本插件修改的是 ComfyUI 的内部实现，按 GPL-3.0 分发，详见 [LICENSE](LICENSE)。
 
-Copyright (C) 2026 <你的名字>
+Copyright (C) 2026 Lumi0523
 
 仓库内不含任何模型权重，MiniMax-H3 的使用请遵守其原始许可。
